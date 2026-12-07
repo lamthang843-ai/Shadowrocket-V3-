@@ -1,0 +1,7 @@
+#!url=https://raw.githubusercontent.com/lamthang843-ai/Shadowrocket-V2/main/modules/SoundCloud_HVB.module
+#!name=SoundCloudGo+ | LamThang
+#!desc=SoundCloudGo+ Free by LamThang
+[Script]
+SoundCloudGo+=type=http-response,pattern=https://api-mobile.soundcloud.com/configuration/ios,requires-body=1,script-path=https://raw.githubusercontent.com/lamthang843-ai/Shadowrocket-V2/main/js/SoundCloudGoPlus_HVB.js
+[MITM]
+hostname= %APPEND% api-mobile.soundcloud.com
